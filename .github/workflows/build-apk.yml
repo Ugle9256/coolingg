@@ -24,7 +24,7 @@ jobs:
           java-version: "17"
 
       - name: Установить Flet
-        run: pip install "flet[all]==X.Y.Z"
+        run: pip install "flet[all]==0.28.3"
 
       - name: Собрать APK
         run: flet build apk --verbose
