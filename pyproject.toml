@@ -1,0 +1,8 @@
+[project]
+name = "cooling"
+version = "1.0.0"
+description = "Время остывания здания"
+dependencies = ["flet==0.28.3"]
+
+[tool.flet.app]
+path = "."
